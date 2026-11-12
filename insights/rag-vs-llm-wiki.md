@@ -1,3 +1,8 @@
+---
+description: "A comparison of vector RAG and LLM-maintained wikis: when each approach works, where it fails, and how to combine them."
+date: "2026-11-06"
+---
+
 # RAG vs. LLM wiki: two ways to give agents knowledge
 
 *Published 6 November 2026 · 8 min read*

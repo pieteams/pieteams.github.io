@@ -1,3 +1,7 @@
+---
+description: "How PieTeams handles data on pieteams.github.io, including hosting logs, Google AdSense cookies and your privacy rights."
+---
+
 # Privacy Policy
 
 **Effective date:** 6 November 2026  

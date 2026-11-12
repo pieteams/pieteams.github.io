@@ -1,3 +1,8 @@
+---
+description: "Why AI agents need ranked, citable search results instead of a single generated answer, and what that means for knowledge base design."
+date: "2026-11-06"
+---
+
 # Why agents need a search engine, not an answer machine
 
 *Published 6 November 2026 · 7 min read*

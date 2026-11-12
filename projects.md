@@ -1,3 +1,7 @@
+---
+description: "PieKBS, PieMDM and PiePLM: what each project does, the stack it uses, and which data problem it solves."
+---
+
 # Projects
 
 PieTeams maintains three open-source projects. They are separate tools, but they share a common design goal: make important information explicit, searchable and portable.

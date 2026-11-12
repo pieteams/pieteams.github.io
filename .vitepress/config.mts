@@ -24,7 +24,13 @@ export default defineConfig({
     ["link", { rel: "icon", type: "image/svg+xml", href: "/logo.svg" }],
     ["meta", { name: "theme-color", content: "#3451b2" }],
     ["meta", { name: "author", content: "PieTeams" }],
-    ["meta", { name: "robots", content: "index, follow" }],
+    [
+      "meta",
+      {
+        name: "google-adsense-account",
+        content: "ca-pub-3177606357477709",
+      },
+    ],
     ["meta", { property: "og:type", content: "website" }],
     ["meta", { property: "og:site_name", content: "PieTeams" }],
     [
@@ -39,14 +45,38 @@ export default defineConfig({
   ],
 
   transformHead({ pageData }) {
+    if (pageData.isNotFound) {
+      return [["meta", { name: "robots", content: "noindex, follow" }]];
+    }
+
     const path = pageData.relativePath
       .replace(/(^|\/)index\.md$/, "$1")
       .replace(/\.md$/, "");
     const canonical = `${SITE_URL}/${path}`;
-    return [
+    const tags = [
       ["link", { rel: "canonical", href: canonical }],
       ["meta", { property: "og:url", content: canonical }],
+      ["meta", { name: "robots", content: "index, follow" }],
     ];
+
+    if (pageData.relativePath.startsWith("insights/") && pageData.frontmatter.date) {
+      tags.push([
+        "script",
+        { type: "application/ld+json" },
+        JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          headline: pageData.title,
+          description: pageData.description,
+          datePublished: pageData.frontmatter.date,
+          url: canonical,
+          author: { "@type": "Organization", name: "PieTeams" },
+          publisher: { "@type": "Organization", name: "PieTeams" },
+        }),
+      ] as any);
+    }
+
+    return tags;
   },
 
   sitemap: {

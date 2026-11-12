@@ -1,3 +1,7 @@
+---
+description: "Articles on agent-native knowledge bases, RAG versus LLM wikis, master data management and PLM for small manufacturers."
+---
+
 # Insights
 
 Notes on knowledge systems, master data and product lifecycle management. These articles explain the design decisions behind our projects; they are not product manuals.

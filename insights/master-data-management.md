@@ -1,3 +1,8 @@
+---
+description: "The symptoms that justify MDM, the smallest useful implementation, and the order in which a growing company should fix master data."
+date: "2026-11-06"
+---
+
 # When a growing company actually needs master data management
 
 *Published 6 November 2026 · 7 min read*

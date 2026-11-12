@@ -1,3 +1,7 @@
+---
+description: "Short answers about PieKBS, PieMDM and PiePLM: licensing, self-hosting, project status and documentation."
+---
+
 # Frequently Asked Questions
 
 ## About the projects

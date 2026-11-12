@@ -1,3 +1,8 @@
+---
+description: "What small manufacturers should demand from PLM, the minimum viable scope, and why PiePLM ships as a design blueprint."
+date: "2026-11-06"
+---
+
 # Product lifecycle management for small manufacturers
 
 *Published 6 November 2026 · 7 min read*

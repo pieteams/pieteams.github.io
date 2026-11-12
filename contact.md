@@ -1,3 +1,7 @@
+---
+description: "How to reach PieTeams: per-project issue trackers, security reporting, documentation corrections and privacy questions."
+---
+
 # Contact
 
 PieTeams works in public. The most reliable way to reach us is through GitHub, where every request is tracked and visible to the community.

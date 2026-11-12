@@ -1,3 +1,7 @@
+---
+description: "Who runs PieTeams, how the projects are organised, and the principles behind our open-source knowledge, master data and PLM work."
+---
+
 # About PieTeams
 
 PieTeams is an independent open-source team. We design and publish software for knowledge management, master data and product lifecycle management.

@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# Google AdSense crawler (used to review the site and serve contextual ads)
+User-agent: Mediapartners-Google
+Allow: /
+
 Sitemap: https://pieteams.github.io/sitemap.xml

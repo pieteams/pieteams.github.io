@@ -1,3 +1,7 @@
+---
+description: "Terms for using pieteams.github.io: open-source licences, acceptable use, advertising and liability."
+---
+
 # Terms of Use
 
 **Effective date:** 6 November 2026
