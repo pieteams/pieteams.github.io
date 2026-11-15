@@ -42,12 +42,17 @@ Cookies are small text files stored by your browser. The Site and its third-part
 | --- | --- | --- | --- |
 | Essential | Deliver the page and its assets; remember theme and language preferences | GitHub Pages, VitePress | Session to 1 year |
 | Advertising | Select, deliver and measure ads; limit repeated ads; detect invalid traffic | Google AdSense and its partners | Up to 2 years, depending on the cookie |
+| Analytics | Measure aggregate traffic and page usage (pages viewed, referrer, approximate location) | Google Analytics 4, loaded through Google Tag Manager | Up to 13 months, depending on the cookie |
 
-You can delete or block cookies in your browser settings. Blocking advertising cookies does not prevent you from reading the documentation.
+You can delete or block cookies in your browser settings. Blocking advertising or analytics cookies does not prevent you from reading the documentation.
 
 ## 3. Analytics
 
-The Site does not currently use a third-party analytics service. If we introduce one, we will update this policy, list the service and its cookies in the table above, and — where required — obtain consent before it is enabled.
+The Site loads **Google Tag Manager** (container `GTM-MRJKH4X8`) on every page. The container is used to deliver the **Google Analytics 4** measurement tag and, where configured, advertising and conversion measurement tags.
+
+Google Analytics 4 records aggregate information such as the pages viewed, the referring page, the approximate location derived from the IP address, browser and device type, and interaction events. We use this data only to understand which documentation is read and to improve it. We do not use it to identify individual readers, and we do not enable Google signals or advertising personalisation through Analytics.
+
+Where consent is required for analytics or advertising cookies, the relevant tags remain inactive until consent is obtained, and you can withdraw consent at any time by clearing or blocking cookies in your browser settings. Blocking these cookies does not prevent you from reading the documentation.
 
 ## 4. Advertising
 
@@ -80,6 +85,7 @@ Information may be processed by the following service providers for the purposes
 
 - **GitHub Pages** — static hosting and content delivery
 - **Google AdSense** — advertising delivery and measurement
+- **Google Tag Manager and Google Analytics 4** — tag delivery and aggregate traffic measurement
 
 These providers process data under their own terms and privacy policies. We may also disclose information if required by law, or to protect the rights, safety and security of the Site, its maintainers or its users.
 

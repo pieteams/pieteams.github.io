@@ -1,6 +1,7 @@
 import { defineConfig } from "vitepress";
 
 const SITE_URL = "https://pieteams.github.io";
+const GOOGLE_TAG_ID = "GTM-MRJKH4X8";
 
 export default defineConfig({
   title: "PieTeams",
@@ -13,6 +14,20 @@ export default defineConfig({
   lastUpdated: true,
 
   head: [
+    [
+      "script",
+      {
+        async: "true",
+        src: `https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_ID}`,
+      },
+    ],
+    [
+      "script",
+      {},
+      `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+    ],
     [
       "script",
       {
@@ -43,6 +58,11 @@ export default defineConfig({
     ],
     ["meta", { name: "twitter:card", content: "summary" }],
   ],
+
+  transformHtml(code) {
+    const noscript = `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GOOGLE_TAG_ID}" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>`;
+    return code.replace(/<body([^>]*)>/i, `<body$1>${noscript}`);
+  },
 
   transformHead({ pageData }) {
     if (pageData.isNotFound) {
